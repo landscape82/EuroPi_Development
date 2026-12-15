@@ -6,8 +6,8 @@
 #
 attrs==21.4.0
     # via pytest
-black==23.11.0
-    # via -r software/requirements_dev.in
+black==25.12.0
+    # via -r requirements_dev.in
 build==0.10.0
     # via pip-tools
 click==8.0.3
@@ -26,7 +26,7 @@ packaging==23.0
 pathspec==0.9.0
     # via black
 pip-tools==6.12.2
-    # via -r software/requirements_dev.in
+    # via -r requirements_dev.in
 platformdirs==2.5.2
     # via black
 pluggy==1.0.0
@@ -36,13 +36,16 @@ py==1.11.0
 pyproject-hooks==1.0.0
     # via build
 pytest==6.2.5
-    # via -r software/requirements_dev.in
+    # via -r requirements_dev.in
+pytokens==0.4.1
+    # via black
 toml==0.10.2
     # via pytest
 tomli==1.2.3
     # via
     #   black
     #   build
+    #   pyproject-hooks
 typing-extensions==4.0.1
     # via black
 wheel==0.37.1
