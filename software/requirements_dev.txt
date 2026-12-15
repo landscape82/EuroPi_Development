@@ -4,21 +4,21 @@
 #
 #    pip-compile software/requirements_dev.in
 #
-attrs==21.4.0
-    # via pytest
 black==23.11.0
-    # via -r software/requirements_dev.in
+    # via -r requirements_dev.in
 build==0.10.0
     # via pip-tools
 click==8.0.3
     # via
     #   black
     #   pip-tools
-iniconfig==1.1.1
+exceptiongroup==1.2.2
+    # via pytest
+iniconfig==2.3.1
     # via pytest
 mypy-extensions==0.4.3
     # via black
-packaging==23.0
+packaging==26.4
     # via
     #   black
     #   build
@@ -26,23 +26,23 @@ packaging==23.0
 pathspec==0.9.0
     # via black
 pip-tools==6.12.2
-    # via -r software/requirements_dev.in
+    # via -r requirements_dev.in
 platformdirs==2.5.2
     # via black
-pluggy==1.0.0
+pluggy==1.7.0
     # via pytest
-py==1.11.0
+pygments==2.21.0
     # via pytest
 pyproject-hooks==1.0.0
     # via build
-pytest==6.2.5
-    # via -r software/requirements_dev.in
-toml==0.10.2
-    # via pytest
-tomli==1.2.3
+pytest==9.2.0
+    # via -r requirements_dev.in
+tomli==2.5.0
     # via
     #   black
     #   build
+    #   pyproject-hooks
+    #   pytest
 typing-extensions==4.0.1
     # via black
 wheel==0.37.1
